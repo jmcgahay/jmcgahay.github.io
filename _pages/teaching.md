@@ -9,6 +9,9 @@ nav_order: 4
 <details markdown="1" open>
 <summary>TAships at UCLA</summary>
 
+**LING 1: Introduction to Study of Language** (Winter 2027)  
+*Instructor:* Prof. Harold Torrence
+
 **LING 185A: Computational Linguistics I** (Fall 2024)  
 *Instructor:* Prof. Laurel Perkins  
 [[syllabus]](../assets/pdf/ling185a_f2024_syllabus.pdf)
